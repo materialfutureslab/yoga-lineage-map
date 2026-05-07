@@ -1,0 +1,298 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f5f4;
+  color: #18181b;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 28px;
+}
+
+.shell {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.hero {
+  background: white;
+  border-radius: 28px;
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+}
+
+.kicker {
+  color: #71717a;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(36px, 5vw, 64px);
+  letter-spacing: -0.05em;
+}
+
+.hero p {
+  color: #52525b;
+  max-width: 720px;
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 320px 1fr 360px;
+  gap: 24px;
+}
+
+.panel {
+  background: white;
+  border-radius: 28px;
+  padding: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+}
+
+.search {
+  width: 100%;
+  border: 1px solid #e4e4e7;
+  border-radius: 16px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+
+.teacher-list {
+  display: grid;
+  gap: 10px;
+}
+
+.teacher-button {
+  width: 100%;
+  border: 0;
+  border-radius: 18px;
+  padding: 14px;
+  text-align: left;
+  background: #f4f4f5;
+  cursor: pointer;
+}
+
+.teacher-button:hover {
+  background: #e4e4e7;
+}
+
+.teacher-button.active {
+  background: #18181b;
+  color: white;
+}
+
+.teacher-button span {
+  display: block;
+  color: #71717a;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.teacher-button.active span {
+  color: #d4d4d8;
+}
+
+.add-box {
+  margin-top: 18px;
+  background: #f4f4f5;
+  border-radius: 22px;
+  padding: 16px;
+}
+
+.add-box h3 {
+  margin: 0 0 12px;
+}
+
+.add-box input,
+.add-box select {
+  width: 100%;
+  border: 1px solid #e4e4e7;
+  border-radius: 14px;
+  padding: 11px;
+  margin-bottom: 10px;
+  background: white;
+}
+
+.primary-button {
+  border: 0;
+  border-radius: 16px;
+  background: #18181b;
+  color: white;
+  padding: 12px 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.graph {
+  min-height: 640px;
+  position: relative;
+  overflow: hidden;
+}
+
+.graph-label {
+  position: absolute;
+  left: 24px;
+  top: 24px;
+  background: #f4f4f5;
+  color: #52525b;
+  padding: 10px 14px;
+  border-radius: 16px;
+  font-size: 14px;
+  z-index: 2;
+}
+
+.graph svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  text-align: center;
+}
+
+.node-circle {
+  width: 82px;
+  height: 82px;
+  border-radius: 999px;
+  background: white;
+  border: 1px solid #e4e4e7;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.node.active .node-circle {
+  background: #18181b;
+  color: white;
+  transform: scale(1.08);
+}
+
+.node-name {
+  width: 140px;
+  margin-left: -29px;
+  margin-top: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #3f3f46;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.avatar {
+  width: 58px;
+  height: 58px;
+  border-radius: 999px;
+  background: #18181b;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.profile h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.meta {
+  color: #71717a;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.bio {
+  color: #52525b;
+  line-height: 1.7;
+}
+
+.section {
+  margin-top: 22px;
+}
+
+.section h3 {
+  color: #71717a;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  background: #f4f4f5;
+  border-radius: 999px;
+  padding: 7px 11px;
+  font-size: 13px;
+}
+
+.link-button {
+  border: 0;
+  width: 100%;
+  text-align: left;
+  background: #f4f4f5;
+  padding: 12px;
+  border-radius: 16px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.link-button:hover {
+  background: #e4e4e7;
+}
+
+.verification {
+  background: #f4f4f5;
+  border-radius: 18px;
+  padding: 14px;
+  color: #52525b;
+}
+
+.empty {
+  color: #a1a1aa;
+  font-size: 14px;
+}
+
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
